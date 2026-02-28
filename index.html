@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parkinson Kunskapsplattform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🧠</span>
+        <div>
+          <h1>Parkinson Kunskapsplattform</h1>
+          <p class="tagline">Information för patienter och vårdgivare</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#patient-info">Patientinformation</a>
+        <a href="#guidelines">Behandlingsriktlinjer</a>
+        <a href="#books">Böcker</a>
+        <a href="#about">Om SWEMODIS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Välkommen till Parkinson Kunskapsplattform</h2>
+        <p>
+          Här samlar vi information, riktlinjer och resurser om Parkinsons sjukdom och
+          andra rörelsestörningar. Materialet är framtaget av <strong>SWEMODIS</strong> –
+          Swedish Movement Disorder Society.
+        </p>
+        <div class="hero-actions">
+          <a href="#patient-info" class="btn btn-primary">Patientinformation</a>
+          <a href="#guidelines" class="btn btn-secondary">Behandlingsriktlinjer</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search -->
+    <section class="search-section">
+      <div class="container">
+        <input
+          type="text"
+          id="search"
+          placeholder="Sök efter information, t.ex. 'dystoni', 'DBS', 'tremor'…"
+          aria-label="Sök"
+        />
+      </div>
+    </section>
+
+    <!-- Patient Information -->
+    <section id="patient-info" class="section">
+      <div class="container">
+        <h2 class="section-title">Patientinformation</h2>
+        <p class="section-desc">
+          Nedladdningsbara PDF-dokument med patientinformation om olika rörelsestörningar
+          och behandlingsformer. Dokumenten är framtagna av SWEMODIS.
+        </p>
+
+        <div class="filter-tabs" role="tablist">
+          <button class="tab active" data-filter="all">Alla</button>
+          <button class="tab" data-filter="parkinson">Parkinsons sjukdom</button>
+          <button class="tab" data-filter="rorelsestorningar">Rörelsestörningar</button>
+          <button class="tab" data-filter="behandling">Behandlingar</button>
+          <button class="tab" data-filter="symtom">Symtom</button>
+        </div>
+
+        <div class="cards-grid" id="patient-cards">
+
+          <!-- Parkinson -->
+          <article class="card" data-category="parkinson">
+            <div class="card-icon">🚶</div>
+            <div class="card-body">
+              <h3>Gång och Freezing</h3>
+              <p>Information om gångsvårigheter och frysningsepisoder vid Parkinsons sjukdom.</p>
+              <div class="card-tags"><span class="tag">Parkinsons sjukdom</span><span class="tag">Motorik</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Gang-och-Freezing_2020.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="parkinson behandling">
+            <div class="card-icon">💉</div>
+            <div class="card-body">
+              <h3>Infusionsbehandlingar vid Parkinsons sjukdom</h3>
+              <p>Information om kontinuerliga infusionsbehandlingar, t.ex. Duodopa och Apomorfin.</p>
+              <div class="card-tags"><span class="tag">Parkinsons sjukdom</span><span class="tag">Behandling</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Infusionsbehandlingar-vid-Parkinsons-sjukdom-patientinfo.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="parkinson behandling">
+            <div class="card-icon">🔬</div>
+            <div class="card-body">
+              <h3>Kirurgiska behandlingar</h3>
+              <p>Information om kirurgiska alternativ vid Parkinsons sjukdom och andra rörelsestörningar.</p>
+              <div class="card-tags"><span class="tag">Parkinsons sjukdom</span><span class="tag">Kirurgi</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Kirurgiska-behandlingar-patientinfo.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="parkinson">
+            <div class="card-icon">🏃</div>
+            <div class="card-body">
+              <h3>Träning vid Parkinsons sjukdom</h3>
+              <p>Råd och rekommendationer om fysisk träning för personer med Parkinsons sjukdom.</p>
+              <div class="card-tags"><span class="tag">Parkinsons sjukdom</span><span class="tag">Träning</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Traning-for-patienter-med-Parkinsons-sjukdom-patientinfo.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="parkinson symtom">
+            <div class="card-icon">😊</div>
+            <div class="card-body">
+              <h3>Humörsymtom</h3>
+              <p>Information om depression, ångest och andra humörsymtom vid Parkinsons sjukdom.</p>
+              <div class="card-tags"><span class="tag">Parkinsons sjukdom</span><span class="tag">Psykiatri</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Humorsymtom-patientinfo.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="parkinson symtom">
+            <div class="card-icon">🧠</div>
+            <div class="card-body">
+              <h3>Kognitiva och beteendestörningar</h3>
+              <p>Information om kognitiva förändringar och beteendestörningar vid Parkinsons sjukdom.</p>
+              <div class="card-tags"><span class="tag">Parkinsons sjukdom</span><span class="tag">Kognition</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Kognitiva-och-Beteendestorningar_2017.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="parkinson symtom">
+            <div class="card-icon">🌙</div>
+            <div class="card-body">
+              <h3>Sömnproblem</h3>
+              <p>Information om sömn störningar och sömnproblem vid Parkinsons sjukdom och andra rörelsestörningar.</p>
+              <div class="card-tags"><span class="tag">Symtom</span><span class="tag">Sömn</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Somnproblem_2020.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="parkinson symtom">
+            <div class="card-icon">🎮</div>
+            <div class="card-body">
+              <h3>Impulskontrollstörningar</h3>
+              <p>Information om impulskontrollstörningar som kan uppstå vid Parkinsons sjukdom.</p>
+              <div class="card-tags"><span class="tag">Parkinsons sjukdom</span><span class="tag">Beteende</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Impulskontrollstorningar-patientinfo.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="parkinson symtom">
+            <div class="card-icon">🫀</div>
+            <div class="card-body">
+              <h3>Ortostatisk hypotension</h3>
+              <p>Information om lågt blodtryck vid uppresning (ortostatisk hypotension).</p>
+              <div class="card-tags"><span class="tag">Symtom</span><span class="tag">Cirkulation</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2024/03/Ortostatisk-Hypotension-2020.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <!-- Rörelsestörningar -->
+          <article class="card" data-category="rorelsestorningar">
+            <div class="card-icon">⚖️</div>
+            <div class="card-body">
+              <h3>Ataxi</h3>
+              <p>Information om ataxi – en grupp sjukdomar med koordinationsstörningar.</p>
+              <div class="card-tags"><span class="tag">Rörelsestörning</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Ataxi-patientinfo.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="rorelsestorningar">
+            <div class="card-icon">🧬</div>
+            <div class="card-body">
+              <h3>Hereditär ataxi</h3>
+              <p>Information om ärftliga ataxisjukdomar och deras genetiska bakgrund.</p>
+              <div class="card-tags"><span class="tag">Rörelsestörning</span><span class="tag">Genetik</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Hereditar-ataxi-patientinfo.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="rorelsestorningar">
+            <div class="card-icon">💪</div>
+            <div class="card-body">
+              <h3>Dystoni</h3>
+              <p>Information om dystoni – ofrivilliga muskelkontraktioner som orsakar onormala rörelser.</p>
+              <div class="card-tags"><span class="tag">Rörelsestörning</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Dystoni_2017.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="rorelsestorningar symtom">
+            <div class="card-icon">🤝</div>
+            <div class="card-body">
+              <h3>Essentiell tremor</h3>
+              <p>Information om essentiell tremor – den vanligaste typen av darrning.</p>
+              <div class="card-tags"><span class="tag">Rörelsestörning</span><span class="tag">Tremor</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Essentiell-Tremor_2017.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="rorelsestorningar">
+            <div class="card-icon">🧩</div>
+            <div class="card-body">
+              <h3>Huntingtons sjukdom</h3>
+              <p>Information om Huntingtons sjukdom – en ärftlig neurodegenerativ sjukdom.</p>
+              <div class="card-tags"><span class="tag">Rörelsestörning</span><span class="tag">Genetik</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Huntingtons-sjukdom_2017.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="rorelsestorningar">
+            <div class="card-icon">👁️</div>
+            <div class="card-body">
+              <h3>Progressiv Supranukleär Pares (PSP)</h3>
+              <p>Information om PSP – en sällsynt neurodegenerativ sjukdom med parkinsonism.</p>
+              <div class="card-tags"><span class="tag">Rörelsestörning</span><span class="tag">Parkinsonism</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Progressiv-Supranuklear-Paralys_2017.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="rorelsestorningar">
+            <div class="card-icon">🔄</div>
+            <div class="card-body">
+              <h3>Multipel Systematrofi (MSA)</h3>
+              <p>Information om MSA – en neurodegenerativ sjukdom som påverkar flera organsystem.</p>
+              <div class="card-tags"><span class="tag">Rörelsestörning</span><span class="tag">Parkinsonism</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Multipel-System-Atrofi_2017.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="rorelsestorningar">
+            <div class="card-icon">🧲</div>
+            <div class="card-body">
+              <h3>Kortikobasal degeneration</h3>
+              <p>Information om kortikobasal degeneration – en sällsynt neurodegenerativ sjukdom.</p>
+              <div class="card-tags"><span class="tag">Rörelsestörning</span><span class="tag">Parkinsonism</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Kortikobasal-degeneration-patientinfo.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="rorelsestorningar symtom">
+            <div class="card-icon">😬</div>
+            <div class="card-body">
+              <h3>Tics och Tourettes syndrom</h3>
+              <p>Information om tics, Tourettes syndrom och relaterade tillstånd.</p>
+              <div class="card-tags"><span class="tag">Rörelsestörning</span><span class="tag">Neuropsykiatri</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Tics-och-Tourettes-Syndrom_2017.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="symtom">
+            <div class="card-icon">🦵</div>
+            <div class="card-body">
+              <h3>Restless Legs Syndrome (RLS)</h3>
+              <p>Information om rastlösa ben-syndromet och behandlingsalternativ.</p>
+              <div class="card-tags"><span class="tag">Symtom</span><span class="tag">Sömn</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/RLS_2020.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <!-- Behandlingar -->
+          <article class="card" data-category="behandling">
+            <div class="card-icon">⚡</div>
+            <div class="card-body">
+              <h3>Deep Brain Stimulation (DBS)</h3>
+              <p>Information om djuphjärnstimulering – en kirurgisk behandlingsmetod.</p>
+              <div class="card-tags"><span class="tag">Behandling</span><span class="tag">Kirurgi</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/DBS_2017.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="behandling">
+            <div class="card-icon">💊</div>
+            <div class="card-body">
+              <h3>Botulinumtoxin</h3>
+              <p>Information om behandling med botulinumtoxin vid dystoni och andra rörelsestörningar.</p>
+              <div class="card-tags"><span class="tag">Behandling</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2009/10/Botulinumtoxin-patientinfo.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="parkinson behandling">
+            <div class="card-icon">📋</div>
+            <div class="card-body">
+              <h3>Terapimöjligheter vid avancerad Parkinsons sjukdom</h3>
+              <p>Översikt av terapimöjligheter för Parkinsons sjukdom i avancerad fas (2021).</p>
+              <div class="card-tags"><span class="tag">Parkinsons sjukdom</span><span class="tag">Avancerad fas</span></div>
+              <a href="https://www.swemodis.se/wp-content/uploads/2021/11/SWEMODIS_folder2021webb.pdf"
+                 class="btn btn-pdf" target="_blank" rel="noopener">Ladda ned PDF</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Treatment Guidelines -->
+    <section id="guidelines" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Behandlingsriktlinjer</h2>
+        <p class="section-desc">
+          Evidensbaserade kliniska riktlinjer för utredning och behandling av rörelsestörningar,
+          framtagna av SWEMODIS och ScandMODIS.
+        </p>
+
+        <div class="guidelines-grid">
+
+          <article class="guideline-card featured">
+            <div class="guideline-header">
+              <span class="guideline-badge">Nyaste 2025</span>
+              <span class="guideline-year">2025</span>
+            </div>
+            <h3>Svenska riktlinjer för utredning och behandling av Parkinsons sjukdom</h3>
+            <p>Version 10, 2025. Den senaste och mest omfattande svenska riktlinjen för Parkinsons sjukdom, täcker utredning, diagnos och alla behandlingsformer.</p>
+            <a href="https://www.swemodis.se/wp-content/uploads/2025/04/Riktlinjer-for-utredning-och-behandling-av-Parkinsons-sjukdom-10-2025.pdf"
+               class="btn btn-primary" target="_blank" rel="noopener">Ladda ned PDF</a>
+          </article>
+
+          <article class="guideline-card">
+            <div class="guideline-header">
+              <span class="guideline-year">2023</span>
+            </div>
+            <h3>Svenska riktlinjer för fysioterapi vid Parkinsons sjukdom</h3>
+            <p>Riktlinjer för fysioterapi och rehabilitering vid Parkinsons sjukdom, inklusive träning och rörelseträning.</p>
+            <a href="https://www.swemodis.se/wp-content/uploads/2023/03/svenska-riktlinjer-for-fysioterapi-vid-parkinsons-sjukdom.pdf"
+               class="btn btn-outline" target="_blank" rel="noopener">Ladda ned PDF</a>
+          </article>
+
+          <article class="guideline-card">
+            <div class="guideline-header">
+              <span class="guideline-year">2021</span>
+            </div>
+            <h3>Svenska riktlinjer för behandling och utredning av tremortillstånd</h3>
+            <p>Version 2, 2021. Riktlinjer för utredning och behandling av tremor, inklusive essentiell tremor och parkinsonistisk tremor.</p>
+            <a href="https://www.swemodis.se/wp-content/uploads/2021/03/Tremor-riktlinjer-2-revidering-2021-1.pdf"
+               class="btn btn-outline" target="_blank" rel="noopener">Ladda ned PDF</a>
+          </article>
+
+          <article class="guideline-card">
+            <div class="guideline-header">
+              <span class="guideline-badge">ScandMODIS 2025</span>
+              <span class="guideline-year">2025</span>
+            </div>
+            <h3>ScandMODIS Konsensus: Apomorfin</h3>
+            <p>Nordisk konsensus kring behandling med apomorfin vid Parkinsons sjukdom i avancerad fas.</p>
+            <a href="https://www.swemodis.se/wp-content/uploads/2026/01/Apomorphine-Consensus-ScandMODIS-2025.pdf"
+               class="btn btn-outline" target="_blank" rel="noopener">Ladda ned PDF</a>
+          </article>
+
+          <article class="guideline-card">
+            <div class="guideline-header">
+              <span class="guideline-badge">ScandMODIS 2025</span>
+              <span class="guideline-year">2025</span>
+            </div>
+            <h3>ScandMODIS Konsensus: Deep Brain Stimulation (DBS)</h3>
+            <p>Nordisk konsensus kring djuphjärnstimulering vid Parkinsons sjukdom och essentiell tremor.</p>
+            <a href="https://www.swemodis.se/wp-content/uploads/2026/01/DBS-Consensus-ScandMODIS-2025.pdf"
+               class="btn btn-outline" target="_blank" rel="noopener">Ladda ned PDF</a>
+          </article>
+
+          <article class="guideline-card">
+            <div class="guideline-header">
+              <span class="guideline-badge">ScandMODIS 2025</span>
+              <span class="guideline-year">2025</span>
+            </div>
+            <h3>ScandMODIS Konsensus: Levodopainfusion</h3>
+            <p>Nordisk konsensus kring kontinuerlig intestinal levodopainfusion (LCIG/CLES) vid avancerad Parkinsons sjukdom.</p>
+            <a href="https://www.swemodis.se/wp-content/uploads/2026/01/Levodopa-Infusion-Consensus-ScandMODIS-2025.pdf"
+               class="btn btn-outline" target="_blank" rel="noopener">Ladda ned PDF</a>
+          </article>
+
+          <article class="guideline-card">
+            <div class="guideline-header">
+              <span class="guideline-badge">ScandMODIS 2025</span>
+              <span class="guideline-year">2025</span>
+            </div>
+            <h3>ScandMODIS Konsensus: MRgFUS</h3>
+            <p>Nordisk konsensus kring MR-guidad fokuserad ultraljudsbehandling (MRgFUS) vid tremor och Parkinsons sjukdom.</p>
+            <a href="https://www.swemodis.se/wp-content/uploads/2026/01/MRgFUS-Consensus-ScandMODIS-2025.pdf"
+               class="btn btn-outline" target="_blank" rel="noopener">Ladda ned PDF</a>
+          </article>
+
+          <article class="guideline-card">
+            <div class="guideline-header">
+              <span class="guideline-year">2021</span>
+            </div>
+            <h3>Terapimöjligheter vid avancerad Parkinsons sjukdom</h3>
+            <p>Uppdaterad sammanfattning (2021) av terapimöjligheter för patienter med avancerad Parkinsons sjukdom.</p>
+            <a href="https://www.swemodis.se/wp-content/uploads/2021/11/SWEMODIS_folder2021webb.pdf"
+               class="btn btn-outline" target="_blank" rel="noopener">Ladda ned PDF</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Books -->
+    <section id="books" class="section">
+      <div class="container">
+        <h2 class="section-title">Böcker om Parkinsons sjukdom</h2>
+        <p class="section-desc">
+          Gratis nedladdningsbara böcker av prof. Espen Dietrichs, tillgängliga på norska.
+        </p>
+        <div class="books-grid">
+          <article class="book-card">
+            <div class="book-cover green">
+              <span>Den gröna boken</span>
+            </div>
+            <div class="book-body">
+              <h3>Den gröna boken</h3>
+              <p class="book-subtitle">För nydiagnostiserade</p>
+              <p>Riktar sig till dig som nyligen fått diagnosen Parkinsons sjukdom och dina närstående. Ger en introduktion till sjukdomen, symtom och behandling.</p>
+              <a href="https://www.swemodis.se/wp-content/uploads/2021/04/den-litt-stoerre-parkinsonboken-bind-1-final.pdf"
+                 class="btn btn-primary" target="_blank" rel="noopener">Ladda ned gratis (PDF)</a>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-cover blue">
+              <span>Den blåa boken</span>
+            </div>
+            <div class="book-body">
+              <h3>Den blåa boken</h3>
+              <p class="book-subtitle">För dem i senare sjukdomsstadier</p>
+              <p>Riktar sig till dig som levt med Parkinsons sjukdom ett tag och dina närstående. Behandlar avancerade symtom, behandlingsalternativ och livskvalitet.</p>
+              <a href="https://www.swemodis.se/wp-content/uploads/2021/04/den-litt-stoerre-parkinsonboken-bind-2-final.pdf"
+                 class="btn btn-primary" target="_blank" rel="noopener">Ladda ned gratis (PDF)</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-alt">
+      <div class="container about-content">
+        <h2 class="section-title">Om SWEMODIS</h2>
+        <p>
+          <strong>SWEMODIS</strong> (Swedish Movement Disorder Society) är en svensk professionell
+          förening för neurologer och andra specialister inom rörelsestörningar. Föreningen arbetar
+          med att ta fram och sprida kliniska riktlinjer, utbilda vårdpersonal och stödja forskning
+          inom området.
+        </p>
+        <p>
+          Allt material på denna plattform är hämtat från SWEMODIS officiella hemsida och är
+          avsett som informationsstöd för patienter, närstående och vårdgivare. För
+          fullständig information, besök
+          <a href="https://www.swemodis.se" target="_blank" rel="noopener">www.swemodis.se</a>.
+        </p>
+        <div class="about-links">
+          <a href="https://www.swemodis.se/information-for-patienter/" class="btn btn-outline" target="_blank" rel="noopener">
+            Patientinformation (SWEMODIS)
+          </a>
+          <a href="https://www.swemodis.se/Behandlingsriktlinjer/" class="btn btn-outline" target="_blank" rel="noopener">
+            Behandlingsriktlinjer (SWEMODIS)
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Parkinson Kunskapsplattform</strong><br />
+        Baserat på material från SWEMODIS – Swedish Movement Disorder Society
+      </div>
+      <div class="footer-links">
+        <a href="https://www.swemodis.se" target="_blank" rel="noopener">swemodis.se</a>
+        <a href="#patient-info">Patientinfo</a>
+        <a href="#guidelines">Riktlinjer</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
